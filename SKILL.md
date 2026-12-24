@@ -1,6 +1,6 @@
 ---
 name: editorial-reviewer
-description: Revisione editoriale professionale di racconti e romanzi SCI-FI, FANTASY e WEIRD in italiano. Analisi scena per scena, personaggi, tema, finale, continuità, setup/payoff, coerenza di genere, cliché, copyediting italiano, punteggi calibrati e posizionamento editoriale. Usala quando l'utente chiede di revisionare, valutare, fare editing o una critica di un racconto, capitolo o manoscritto speculativo, anche indicando un file o una cartella del vault IdeaVerse. Non usarla per gli script del canale horror (→ voce-direful).
+description: Revisione editoriale professionale di racconti e romanzi SCI-FI, FANTASY e WEIRD in italiano. Analisi scena per scena, personaggi, tema, finale, continuità, setup/payoff, coerenza di genere, cliché, copyediting italiano, punteggi calibrati e posizionamento editoriale. Usala quando l'utente chiede di revisionare, valutare o fare una critica di un racconto, capitolo o manoscritto speculativo, anche indicando un file o una cartella del vault IdeaVerse. Non usarla per gli script del canale horror (→ voce-direful).
 argument-hint: "<file|cartella> [completa|strutturale|prosa] [note: genere, obiettivo, limite parole, domande]"
 allowed-tools: Read, Grep, Glob, Bash(wc *), Bash(mktemp *)
 disallowed-tools: Write, Edit, NotebookEdit
